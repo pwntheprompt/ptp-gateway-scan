@@ -1,0 +1,21 @@
+# Never commit real targets or scan output
+authorized-targets.txt
+targets.txt
+report.json
+report.md
+*.report.json
+*.report.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

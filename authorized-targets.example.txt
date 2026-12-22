@@ -1,0 +1,11 @@
+# ptp-gateway-scan authorized targets
+# One explicit host or URL per line. Lines starting with # are ignored.
+# CIDR ranges (10.0.0.0/24) and wildcards (*.example.com) are REFUSED.
+#
+# Only list hosts you OWN or hold WRITTEN PERMISSION to test.
+#
+# Examples (replace with your own authorized hosts):
+# https://chat.example.com
+# gateway.internal.example.com
+# 10.0.4.12:11434
+# ollama.lab.example.com:11434
