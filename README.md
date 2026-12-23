@@ -30,6 +30,15 @@ the product, and reports which answer without authentication, with a severity.
 (never POSTs to `/chat/completions`), exfiltrate data, or mutate anything. It also
 refuses CIDR ranges and wildcards — explicit hosts only, no mass scanning.
 
+## See it run
+
+![sample run](examples/sample-run.png)
+
+Real output from the tool run against a **lab of mock gateways on localhost** — not a
+scan of any real system. See [`examples/sample-report.md`](examples/sample-report.md)
+for the full report. You can reproduce an equivalent run on your own machine with no
+targets and no network via `python3 selftest.py` (below).
+
 ## Authorization
 
 This tool runs only with:
